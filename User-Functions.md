@@ -4,11 +4,11 @@ With the User Functions, you can Define Custom search Targets and Custom3D Marke
 ### Streamator_fnc_addSearchTarget
 Add a Target to Search for
 
-Parameter(s):
-0. Name of Target [`<String>`]
-1. Target [`<Object>`], [`<String>`], [`<Location>`], [`<Array>`]
-2. Distance Offset [`<Number>`] (Default: 5)
-3. Hight Offset [`<Number>`] (Default: 1)
+Parameter(s):    
+- Name of Target [`<String>`]
+- Target [`<Object>`], [`<String>`], [`<Location>`], [`<Array>`]
+- Distance Offset [`<Number>`] (Default: 5)
+- Hight Offset [`<Number>`] (Default: 1)
 
 ```sqf
 ["Bob", bob, 3, 1.5] call Streamator_fnc_addSearchTarget;
@@ -18,11 +18,16 @@ Parameter(s):
 ```
 
 ### Streamator_fnc_addCustom3dIcon
-Add Custom 3dIcon to Render
+Streamator_fnc_addCustom3dIcon is a Wrapper for [CLib_fnc_add3dGraphics](https://takticool.github.io/CLib/#/3dGraphics?id=clib_fnc_add3dgraphics) that adds the ability to hide the icons via F3
 
-0. Icon ID [`<String>`]
-1. CLib GraphicsData [`<3dGraphicsData>`]
+Remark(s):  
+For removing Custom Icons use [CLib_fnc_remove3dGraphics](https://takticool.github.io/CLib/#/3dGraphics?id=clib_fnc_remove3dgraphics)
 
+Parameter(s):  
+- Icon ID [`<String>`]
+- CLib GraphicsData [`<3dGraphicsData>`]
+
+[Reference/Example Code](https://takticool.github.io/CLib/#/3dGraphics?id=clib_fnc_add3dgraphics)
 
 [`<Control>`]: https://community.bistudio.com/wiki/Control
 [`<Anything>`]: https://community.bistudio.com/wiki/Anything
