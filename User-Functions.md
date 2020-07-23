@@ -1,5 +1,8 @@
 With the User Functions, you can Define Custom search Targets and Custom3D Markers.
 
+> Remark:
+These functions need to be called from a CLib Context. The easiest way todo that from a mission creator perspective is to eather use [CLib_fnc_registerEntryPoint](https://takticool.github.io/CLib/#/core/misc?id=clib_fnc_registerentrypoint) or [MissionModules](https://takticool.github.io/CLib/#/core/missionModuleLoader)
+
 
 ### Streamator_fnc_addSearchTarget
 Add a Target to Search for
